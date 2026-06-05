@@ -1,0 +1,4 @@
+interface:
+  display_name: "API SQL Performance Optimizer"
+  short_description: "Optimize Java APIs and MySQL queries"
+  default_prompt: "Use $api-sql-performance-optimizer to analyze this slow Java API or MyBatis SQL and propose a verified optimization."
